@@ -103,9 +103,6 @@ data-warehouse-project/
 ---
 
 
-## 🛡️ License
-
-
 ## 🌟 About Me
 
 I am a Statistics graduate with hands-on experience in SQL, Power BI, and Advanced Excel, specializing in data cleaning, analysis, visualization, and interactive dashboard development.

@@ -109,4 +109,4 @@ I am a Statistics graduate with hands-on experience in SQL, Power BI, and Advanc
 
 Let's stay in touch! Feel free to connect with me on the following platforms:
 
-[![LinkedIn](https://www.linkedin.com/in/asif-hossain-nasir/)
+[LinkedIn](https://www.linkedin.com/in/asif-hossain-nasir/)
